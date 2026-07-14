@@ -13,8 +13,8 @@
         <!-- Custom Fullscreen Menu -->
         <div class="custom-mobile-menu d-xl-flex" id="mobileMenu">
             <!-- Navigation Links -->
-            <ul class="navbar-nav mx-auto justify-content-center gap-2 gap-xl-4 mobile-menu-links">
-                <li class="nav-item"><a class="nav-link fw-bold text-primary" href="index.html">Home</a></li>
+            <ul class="navbar-nav mx-auto justify-content-center gap-2 mobile-menu-links">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
                 <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
                 <li class="nav-item"><a class="nav-link" href="features.html">Features</a></li>
                 <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
@@ -24,14 +24,25 @@
                 <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
             </ul>
             <!-- Login Button -->
-            <div class="d-flex align-items-center w-100 w-xl-auto pb-5 pb-xl-0 mobile-login-wrap">
-                <a href="login.html" class="btn btn-glow w-100 mobile-login-btn">Login</a>
+            <div class="d-flex align-items-center pb-5 pb-xl-0 mobile-login-wrap">
+                <a href="login.html" class="btn btn-glow w-100 mobile-login-btn d-flex align-items-center justify-content-center gap-2">
+                    Login <span class="material-symbols-outlined login-rotate-icon">arrow_forward</span>
+                </a>
             </div>
         </div>
     </div>
 </nav>
 
 <style>
+/* Rotating Icon Logic */
+.login-rotate-icon {
+    transition: transform 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.mobile-login-btn:hover .login-rotate-icon {
+    transform: rotate(-45deg);
+}
+
 /* Desktop Layout */
 .custom-mobile-menu {
     flex-basis: 100%;
