@@ -34,14 +34,42 @@ document.addEventListener("DOMContentLoaded", () => {
             }
         });
 
-        // Initialize AOS animations after components are injected
-        if (typeof AOS !== 'undefined') {
-            AOS.init({
-                once: true,
-                offset: 50,
-                duration: 800,
-                easing: 'ease-out-cubic',
-            });
+        // Handle Preloader (Wait exactly 2.5 seconds, then hide and trigger animations)
+        const preloader = document.getElementById('stacklyPreloader');
+        if (preloader) {
+            // Disable scroll while preloading
+            document.body.style.overflow = 'hidden';
+            
+            // Wait exactly 2.5 seconds
+            setTimeout(() => {
+                preloader.classList.add('fade-out');
+                
+                // Wait for fade out transition (0.6s) before hiding and starting animations
+                setTimeout(() => {
+                    preloader.style.display = 'none';
+                    document.body.style.overflow = 'auto'; // Restore scroll
+                    
+                    // Initialize AOS animations AFTER preloading is completely done
+                    if (typeof AOS !== 'undefined') {
+                        AOS.init({
+                            once: true,
+                            offset: 50,
+                            duration: 800,
+                            easing: 'ease-out-cubic',
+                        });
+                    }
+                }, 600); 
+            }, 2000); 
+        } else {
+            // Fallback if no preloader exists on the page
+            if (typeof AOS !== 'undefined') {
+                AOS.init({
+                    once: true,
+                    offset: 50,
+                    duration: 800,
+                    easing: 'ease-out-cubic',
+                });
+            }
         }
 
         // Initialize Swiper Hero if it exists on page
