@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Stackly | Solutions</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <main>
+        <section class="subpage-hero responsive-hero-padding text-center position-relative overflow-hidden" style="background-image: url('https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&q=80&w=2000');">
+            <div class="hero-orb hero-orb-1"></div>
+            <div class="hero-orb hero-orb-2"></div>
+            <div class="container position-relative z-1" data-aos="zoom-in" data-aos-duration="1000">
+                <div class="d-inline-flex align-items-center gap-2 px-3 py-1 glass rounded-pill mb-4 border-primary">
+                    <span class="material-symbols-outlined text-primary-custom fs-6">category</span>
+                    <span class="text-primary-custom fw-bold small text-uppercase" style="letter-spacing: 1px;">Solutions</span>
+                </div>
+                <h1 class="display-4 display-md-2 fw-bolder mb-4 text-white">
+                    Solutions for <br/><span class="gradient-text">Every Industry</span>
+                </h1>
+                <p class="lead text-muted-custom mx-auto mb-5 fs-4" style="max-width: 700px;">
+                    Stackly adapts to the unique challenges of your vertical.
+                </p>
+            </div>
+        </section>
+
+        <!-- Industry Solutions Grid -->
+        <section class="py-5 pt-5">
+            <div class="container">
+                <div class="row g-4">
+                    <!-- E-commerce -->
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                        <div class="glass p-5 h-100 text-center feature-card border-0" style="background: rgba(0,229,255,0.03);">
+                            <span class="material-symbols-outlined fs-1 text-primary-custom mb-4">shopping_cart</span>
+                            <h4 class="fw-bold mb-3">E-Commerce</h4>
+                            <p class="text-muted-custom">Automate WISMO (Where Is My Order) queries, process returns instantly, and drive upsells with personalized product recommendations right in the chat.</p>
+                        </div>
+                    </div>
+                    <!-- SaaS -->
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                        <div class="glass p-5 h-100 text-center feature-card border-0" style="background: rgba(217,70,239,0.03);">
+                            <span class="material-symbols-outlined fs-1 mb-4" style="color: var(--secondary)">cloud</span>
+                            <h4 class="fw-bold mb-3">SaaS & Tech</h4>
+                            <p class="text-muted-custom">Reduce tier-1 support by instantly answering technical questions based on your API documentation and executing account upgrades automatically.</p>
+                        </div>
+                    </div>
+                    <!-- Internal HR -->
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                        <div class="glass p-5 h-100 text-center feature-card border-0" style="background: rgba(245,158,11,0.03);">
+                            <span class="material-symbols-outlined fs-1 mb-4" style="color: var(--tertiary)">badge</span>
+                            <h4 class="fw-bold mb-3">Internal HR / IT</h4>
+                            <p class="text-muted-custom">Deploy Stackly to your internal Slack to instantly resolve employee questions about PTO, benefits, or reset passwords without bothering IT.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Departmental Solutions Tabs -->
+        <section class="py-5 my-5">
+            <div class="container">
+                <div class="text-center mb-5" data-aos="fade-up">
+                    <h2 class="display-5 fw-bold mb-3 text-white">Solutions by Department</h2>
+                    <p class="lead text-muted-custom">Empower every team in your organization with AI.</p>
+                </div>
+                
+                <ul class="nav nav-pills justify-content-center mb-5 gap-3" id="departmentTabs" role="tablist" data-aos="fade-up">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active glass border-info text-white rounded-pill px-4 py-2" id="support-tab" data-bs-toggle="tab" data-bs-target="#support-tab-pane" type="button" role="tab">Customer Support</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link glass border-secondary text-white rounded-pill px-4 py-2" id="sales-tab" data-bs-toggle="tab" data-bs-target="#sales-tab-pane" type="button" role="tab">Sales & Leads</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link glass border-success text-white rounded-pill px-4 py-2" id="it-tab" data-bs-toggle="tab" data-bs-target="#it-tab-pane" type="button" role="tab">IT & HR</button>
+                    </li>
+                </ul>
+                
+                <div class="tab-content" id="departmentTabsContent" data-aos="fade-up" data-aos-delay="200">
+                    <!-- Support Tab -->
+                    <div class="tab-pane fade show active" id="support-tab-pane" role="tabpanel" tabindex="0">
+                        <div class="glass p-5 rounded-4 border-info">
+                            <div class="row align-items-center g-4">
+                                <div class="col-lg-6">
+                                    <h3 class="fw-bold text-white mb-3">Scale Support Instantly</h3>
+                                    <p class="text-muted-custom mb-4">Handle seasonal spikes without hiring temps. Stackly resolves 60-80% of tier 1 tickets autonomously, allowing your human agents to focus on high-value, complex cases.</p>
+                                    <ul class="list-unstyled mb-0">
+                                        <li class="mb-2 text-white-50"><i class="material-symbols-outlined text-info align-middle me-2 fs-5">check</i> 24/7 Global Coverage</li>
+                                        <li class="mb-2 text-white-50"><i class="material-symbols-outlined text-info align-middle me-2 fs-5">check</i> Multilingual Responses</li>
+                                        <li class="mb-2 text-white-50"><i class="material-symbols-outlined text-info align-middle me-2 fs-5">check</i> Seamless human handoff</li>
+                                    </ul>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="bg-dark p-4 rounded-3 border border-info" style="--bs-bg-opacity: .5;">
+                                        <div class="d-flex align-items-center gap-3 mb-3">
+                                            <div class="rounded-circle bg-info bg-opacity-25 p-2"><span class="material-symbols-outlined text-info">person</span></div>
+                                            <div>
+                                                <div class="text-white fw-bold small">Customer</div>
+                                                <div class="text-muted-custom small">Where is my order #8492?</div>
+                                            </div>
+                                        </div>
+                                        <div class="d-flex align-items-center gap-3">
+                                            <div class="rounded-circle bg-primary bg-opacity-25 p-2"><span class="material-symbols-outlined text-primary">smart_toy</span></div>
+                                            <div>
+                                                <div class="text-white fw-bold small">Stackly</div>
+                                                <div class="text-muted-custom small">Your order #8492 shipped yesterday via FedEx (Tracking: 1234). It will arrive tomorrow by 8 PM.</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Sales Tab -->
+                    <div class="tab-pane fade" id="sales-tab-pane" role="tabpanel" tabindex="0">
+                        <div class="glass p-5 rounded-4 border-secondary">
+                            <div class="row align-items-center g-4">
+                                <div class="col-lg-6">
+                                    <h3 class="fw-bold text-white mb-3">Qualify Leads 24/7</h3>
+                                    <p class="text-muted-custom mb-4">Don't let interested prospects bounce. Our AI engages visitors, qualifies them based on your BANT criteria, and books meetings directly on your sales team's calendar.</p>
+                                    <ul class="list-unstyled mb-0">
+                                        <li class="mb-2 text-white-50"><i class="material-symbols-outlined text-secondary align-middle me-2 fs-5">check</i> Interactive Lead Capture</li>
+                                        <li class="mb-2 text-white-50"><i class="material-symbols-outlined text-secondary align-middle me-2 fs-5">check</i> Automated Calendly/HubSpot Booking</li>
+                                        <li class="mb-2 text-white-50"><i class="material-symbols-outlined text-secondary align-middle me-2 fs-5">check</i> CRM Data Sync</li>
+                                    </ul>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="bg-dark p-4 rounded-3 border border-secondary" style="--bs-bg-opacity: .5;">
+                                        <div class="d-flex align-items-center gap-3 mb-3">
+                                            <div class="rounded-circle bg-primary bg-opacity-25 p-2"><span class="material-symbols-outlined text-primary">smart_toy</span></div>
+                                            <div>
+                                                <div class="text-white fw-bold small">Stackly</div>
+                                                <div class="text-muted-custom small">Are you looking for our Starter or Enterprise solutions?</div>
+                                            </div>
+                                        </div>
+                                        <div class="d-flex align-items-center gap-3 mb-3">
+                                            <div class="rounded-circle bg-secondary bg-opacity-25 p-2"><span class="material-symbols-outlined text-secondary">person</span></div>
+                                            <div>
+                                                <div class="text-white fw-bold small">Visitor</div>
+                                                <div class="text-muted-custom small">Enterprise. We have 500 agents.</div>
+                                            </div>
+                                        </div>
+                                        <div class="d-flex align-items-center gap-3">
+                                            <div class="rounded-circle bg-primary bg-opacity-25 p-2"><span class="material-symbols-outlined text-primary">smart_toy</span></div>
+                                            <div>
+                                                <div class="text-white fw-bold small">Stackly</div>
+                                                <div class="text-muted-custom small">Perfect. Let me schedule a demo with our Enterprise team for you.</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- IT Tab -->
+                    <div class="tab-pane fade" id="it-tab-pane" role="tabpanel" tabindex="0">
+                        <div class="glass p-5 rounded-4 border-success">
+                            <div class="row align-items-center g-4">
+                                <div class="col-lg-6">
+                                    <h3 class="fw-bold text-white mb-3">Automate Internal Helpdesks</h3>
+                                    <p class="text-muted-custom mb-4">Connect Stackly to your internal wiki, Confluence, and IT systems. Employees can ask questions in Slack and get instant, accurate answers about policies or IT requests.</p>
+                                    <ul class="list-unstyled mb-0">
+                                        <li class="mb-2 text-white-50"><i class="material-symbols-outlined text-success align-middle me-2 fs-5">check</i> Slack/Teams Integration</li>
+                                        <li class="mb-2 text-white-50"><i class="material-symbols-outlined text-success align-middle me-2 fs-5">check</i> Auto-password Resets via Okta</li>
+                                        <li class="mb-2 text-white-50"><i class="material-symbols-outlined text-success align-middle me-2 fs-5">check</i> HR Policy Q&A</li>
+                                    </ul>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="text-center">
+                                        <span class="material-symbols-outlined text-success display-1 mb-3">hub</span>
+                                        <h4 class="text-white">Seamless Internal Integrations</h4>
+                                        <p class="text-muted-custom small">Jira, Confluence, Okta, Workday, Slack.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Case Study / ROI Metrics -->
+        <section class="py-5 my-5" style="background-color: rgba(0,229,255,0.02);">
+            <div class="container">
+                <div class="row g-4 text-center">
+                    <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                        <div class="display-3 fw-bolder text-info mb-2">45%</div>
+                        <h4 class="text-white fw-bold">Avg. Ticket Deflection</h4>
+                        <p class="text-muted-custom small">Immediate reduction in human agent workload within 30 days.</p>
+                    </div>
+                    <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                        <div class="display-3 fw-bolder text-warning mb-2">&lt; 2s</div>
+                        <h4 class="text-white fw-bold">Response Time</h4>
+                        <p class="text-muted-custom small">Customers get accurate answers instantly, eliminating wait times.</p>
+                    </div>
+                    <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                        <div class="display-3 fw-bolder text-success mb-2">$1.2M</div>
+                        <h4 class="text-white fw-bold">Cost Savings</h4>
+                        <p class="text-muted-custom small">Average annual savings for enterprise customers using Stackly.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Solution Spotlight (E-commerce) -->
+        <section class="py-5 my-5">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6" data-aos="fade-right">
+                        <div class="glass p-4 rounded-4 hover-lift">
+                            <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?auto=format&fit=crop&q=80&w=800" class="w-100 rounded-3" alt="E-commerce Solution" style="opacity: 0.8;">
+                        </div>
+                    </div>
+                    <div class="col-lg-6" data-aos="fade-left">
+                        <span class="badge bg-primary px-3 py-2 rounded-pill mb-3">Retail & E-commerce</span>
+                        <h2 class="display-5 fw-bold mb-4 text-white">Turn returns into <br/>retained revenue.</h2>
+                        <p class="lead text-muted-custom mb-4">
+                            Handle WISMO (Where is my order?), returns, and exchanges natively without human intervention.
+                        </p>
+                        <p class="text-muted-custom mb-4">
+                            Stackly connects directly to Shopify, BigCommerce, and your logistics providers. When a customer asks for a return, the AI validates policy, generates a return label, and seamlessly offers a bonus store credit to retain revenue.
+                        </p>
+                        <a href="#" class="btn btn-outline-info rounded-pill px-4 py-2">See E-commerce Demo</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Solution Spotlight (SaaS) -->
+        <section class="py-5 my-5">
+            <div class="container">
+                <div class="row align-items-center flex-row-reverse g-5">
+                    <div class="col-lg-6" data-aos="fade-left">
+                        <div class="glass p-4 rounded-4 hover-lift">
+                            <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&q=80&w=800" class="w-100 rounded-3" alt="SaaS Solution" style="opacity: 0.8; filter: saturate(1.5);">
+                        </div>
+                    </div>
+                    <div class="col-lg-6" data-aos="fade-right">
+                        <span class="badge bg-secondary px-3 py-2 rounded-pill mb-3">SaaS & Technology</span>
+                        <h2 class="display-5 fw-bold mb-4 text-white">Level-up your <br/>developer support.</h2>
+                        <p class="lead text-muted-custom mb-4">
+                            Ingest complex API documentation and Github repos to provide instant technical assistance.
+                        </p>
+                        <p class="text-muted-custom mb-4">
+                            Your technical users don't want to wait 24 hours for an engineer to review their support ticket. Stackly can write code snippets, debug error logs, and explain your API endpoints in real-time.
+                        </p>
+                        <a href="#" class="btn btn-outline-secondary rounded-pill px-4 py-2">See SaaS Demo</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Wall of Love (Industry-focused) -->
+        <section class="py-5 my-5 bg-dark">
+            <div class="container">
+                <div class="text-center mb-5" data-aos="fade-up">
+                    <h2 class="display-5 fw-bold mb-3 text-white">Trusted by industry leaders</h2>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                        <div class="glass p-4 h-100 rounded-4 hover-glow border-info">
+                            <div class="d-flex text-warning mb-3">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="text-white fst-italic mb-4">"Stackly completely transformed our Black Friday operations. We handled 3x the volume with zero extra headcount."</p>
+                            <div class="d-flex align-items-center gap-3">
+                                <div class="rounded-circle bg-info text-white d-flex align-items-center justify-content-center fw-bold" style="width: 40px; height: 40px;">R</div>
+                                <div>
+                                    <div class="text-white fw-bold small">Retail Giant Ops</div>
+                                    <div class="text-muted-custom small">Director of CX</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                        <div class="glass p-4 h-100 rounded-4 hover-glow border-secondary">
+                            <div class="d-flex text-warning mb-3">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="text-white fst-italic mb-4">"Our engineers used to spend 20% of their time answering API questions. Now Stackly handles all of it flawlessly."</p>
+                            <div class="d-flex align-items-center gap-3">
+                                <div class="rounded-circle bg-secondary text-white d-flex align-items-center justify-content-center fw-bold" style="width: 40px; height: 40px;">S</div>
+                                <div>
+                                    <div class="text-white fw-bold small">SaaS Unicorn</div>
+                                    <div class="text-muted-custom small">VP of Engineering</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 mx-auto" data-aos="fade-up" data-aos-delay="300">
+                        <div class="glass p-4 h-100 rounded-4 hover-glow border-success">
+                            <div class="d-flex text-warning mb-3">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="text-white fst-italic mb-4">"The internal IT bot deflects 1,000+ tickets a month. It's the most highly-rated tool we've deployed to employees."</p>
+                            <div class="d-flex align-items-center gap-3">
+                                <div class="rounded-circle bg-success text-white d-flex align-items-center justify-content-center fw-bold" style="width: 40px; height: 40px;">F</div>
+                                <div>
+                                    <div class="text-white fw-bold small">Fintech Leader</div>
+                                    <div class="text-muted-custom small">CIO</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA -->
+        <section class="py-5 mb-5 mt-4">
+            <div class="container" data-aos="zoom-in" data-aos-duration="1000">
+                <div class="glass p-5 rounded-4 text-center glow-primary position-relative overflow-hidden py-5" style="border-width: 2px;">
+                    <div class="position-absolute top-0 start-0 w-100 h-100" style="background: radial-gradient(circle at top right, rgba(0,229,255,0.2), transparent 50%); pointer-events: none;"></div>
+                    <h2 class="display-4 fw-bold mb-4 position-relative z-1 text-white">See it in action for your industry.</h2>
+                    <p class="lead text-muted-custom mb-5 mx-auto position-relative z-1" style="max-width: 600px;">
+                        Book a personalized demo to see how Stackly performs on your actual company data.
+                    </p>
+                    <div class="d-flex flex-column flex-sm-row justify-content-center gap-4 position-relative z-1">
+                        <button class="btn btn-glow py-3 px-5 fs-5">Schedule Demo</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer-placeholder"></div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
