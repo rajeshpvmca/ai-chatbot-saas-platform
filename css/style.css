@@ -105,57 +105,73 @@ h1, h2, h3, h4, h5, h6, .navbar-brand {
     box-shadow: 0 0 35px rgba(0, 229, 255, 0.15);
 }
 
-/* Premium Buttons */
+/* Premium Buttons Animation */
+@keyframes btnSweep {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Global Base Button styling */
+.btn {
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border-radius: 50px;
+    font-weight: 600;
+}
+
+.btn:hover {
+    transform: translateY(-4px) scale(1.03);
+}
+
 .btn-glow {
-    background: linear-gradient(135deg, var(--primary) 0%, #0077ff 100%);
-    color: #000;
+    background: linear-gradient(270deg, var(--primary), var(--secondary), var(--primary));
+    background-size: 200% auto;
+    color: #fff !important;
     font-weight: 700;
     border: none;
-    border-radius: 50px;
-    padding: 0.75rem 2rem;
-    transition: all 0.3s ease;
-    box-shadow: 0 4px 20px rgba(0, 229, 255, 0.35);
+    padding: 0.75rem 2.25rem;
+    box-shadow: 0 4px 15px rgba(0, 229, 255, 0.2);
     position: relative;
     overflow: hidden;
     z-index: 1;
 }
 
-.btn-glow::before {
+.btn-glow:hover {
+    color: #fff !important;
+    box-shadow: 0 15px 35px rgba(217, 70, 239, 0.5); /* Glows secondary color on hover */
+    animation: btnSweep 2.5s linear infinite;
+}
+
+.btn-glass, .btn-outline-light {
+    background: rgba(255, 255, 255, 0.03) !important;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    color: var(--text-color) !important;
+    padding: 0.75rem 2.25rem;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.btn-glass:hover, .btn-outline-light:hover {
+    background: rgba(0, 229, 255, 0.1) !important; /* theme primary tint */
+    color: #fff !important;
+    border-color: var(--primary) !important;
+    box-shadow: 0 10px 25px rgba(0, 229, 255, 0.25);
+}
+
+.btn-glass::before, .btn-outline-light::before {
     content: '';
     position: absolute;
-    top: 0; left: 0; width: 100%; height: 100%;
-    background: linear-gradient(135deg, #4cd6ff 0%, var(--primary) 100%);
-    z-index: -1;
-    transition: opacity 0.3s ease;
-    opacity: 0;
+    top: 0; left: -100%; width: 50%; height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+    transform: skewX(-20deg);
+    transition: 0s;
 }
 
-.btn-glow:hover {
-    color: #000;
-    transform: translateY(-3px) scale(1.02);
-    box-shadow: 0 10px 30px rgba(0, 229, 255, 0.6);
-}
-
-.btn-glow:hover::before {
-    opacity: 1;
-}
-
-.btn-glass {
-    background: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(255, 255, 255, 0.15);
-    color: var(--text-color);
-    font-weight: 600;
-    border-radius: 50px;
-    padding: 0.75rem 2rem;
-    transition: all 0.3s ease;
-}
-
-.btn-glass:hover {
-    background: rgba(255, 255, 255, 0.15);
-    color: #fff;
-    border-color: rgba(255, 255, 255, 0.4);
-    transform: translateY(-3px) scale(1.02);
-    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+.btn-glass:hover::before, .btn-outline-light:hover::before {
+    left: 200%;
+    transition: 0.7s ease-in-out;
 }
 
 /* Typography Enhancements */
