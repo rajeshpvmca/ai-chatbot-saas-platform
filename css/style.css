@@ -862,3 +862,35 @@ select:-webkit-autofill:active {
     transition: background-color 5000s ease-in-out 0s;
     caret-color: #ffffff !important;
 }
+
+/* Social Media Hover Animations */
+.social-icon-btn {
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+}
+.social-icon-btn:hover {
+    transform: translateY(-5px) scale(1.15);
+}
+.social-icon-x:hover { 
+    background-color: #000000 !important; 
+    color: #ffffff !important; 
+    box-shadow: 0 8px 20px rgba(255,255,255,0.15) !important; 
+    border-color: rgba(255,255,255,0.2) !important;
+}
+.social-icon-linkedin:hover { 
+    background-color: #0077b5 !important; 
+    color: #ffffff !important; 
+    box-shadow: 0 8px 20px rgba(0, 119, 181, 0.4) !important; 
+    border-color: #0077b5 !important;
+}
+.social-icon-github:hover { 
+    background-color: #24292e !important; 
+    color: #ffffff !important; 
+    box-shadow: 0 8px 20px rgba(255, 255, 255, 0.2) !important; 
+    border-color: rgba(255,255,255,0.2) !important;
+}
+.social-icon-instagram:hover { 
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%) !important; 
+    color: #ffffff !important; 
+    box-shadow: 0 8px 20px rgba(220, 39, 67, 0.4) !important;
+    border-color: transparent !important;
+}
