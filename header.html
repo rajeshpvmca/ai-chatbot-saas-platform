@@ -1,16 +1,20 @@
 <!-- TopNavBar -->
-<nav class="navbar navbar-expand-xl fixed-top glass-nav py-3">
-    <div class="container">
-        <a class="navbar-brand" href="index.html">
-                <div style="-webkit-mask: url('assets/images/logoStackly.webp') no-repeat center left; -webkit-mask-size: contain; mask: url('assets/images/logoStackly.webp') no-repeat center left; mask-size: contain; background-color: var(--primary); width: 160px; height: 50px;"
-                    aria-label="Stackly Logo"></div>
+<nav class="navbar navbar-expand-xl fixed-top glass-nav py-3" style="z-index: 1050;">
+    <div class="container position-relative">
+        <a class="navbar-brand position-relative" style="z-index: 1060;" href="index.html">
+            <div style="-webkit-mask: url('assets/images/logoStackly.webp') no-repeat center left; -webkit-mask-size: contain; mask: url('assets/images/logoStackly.webp') no-repeat center left; mask-size: contain; background-color: var(--primary); width: 160px; height: 50px;"
+                aria-label="Stackly Logo"></div>
         </a>
-        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="material-symbols-outlined text-white">menu</span>
+        <button class="navbar-toggler border-0 shadow-none position-relative" style="z-index: 1060;" type="button" onclick="document.getElementById('mobileMenu').classList.toggle('show-menu'); this.classList.toggle('menu-open');" aria-label="Toggle navigation">
+            <span class="material-symbols-outlined text-white fs-1 menu-icon-default">menu</span>
+            <span class="material-symbols-outlined text-white fs-1 menu-icon-close d-none">close</span>
         </button>
-        <div class="collapse navbar-collapse text-center text-xl-start" id="navbarNav">
-            <ul class="navbar-nav mx-auto">
-                <li class="nav-item"><a class="nav-link fw-bold" href="index.html">Home</a></li>
+
+        <!-- Custom Fullscreen Menu -->
+        <div class="custom-mobile-menu d-xl-flex" id="mobileMenu">
+            <!-- Navigation Links -->
+            <ul class="navbar-nav mx-auto justify-content-center gap-2 gap-xl-4 mobile-menu-links">
+                <li class="nav-item"><a class="nav-link fw-bold text-primary" href="index.html">Home</a></li>
                 <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
                 <li class="nav-item"><a class="nav-link" href="features.html">Features</a></li>
                 <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
@@ -19,9 +23,102 @@
                 <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
                 <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
             </ul>
-            <div class="d-flex justify-content-center justify-content-xl-start align-items-center gap-3 mt-3 mt-xl-0">
-                <a href="login.html" class="btn btn-glow w-100 w-xl-auto">Login</a>
+            <!-- Login Button -->
+            <div class="d-flex align-items-center w-100 w-xl-auto pb-5 pb-xl-0 mobile-login-wrap">
+                <a href="login.html" class="btn btn-glow w-100 mobile-login-btn">Login</a>
             </div>
         </div>
     </div>
 </nav>
+
+<style>
+/* Desktop Layout */
+.custom-mobile-menu {
+    flex-basis: 100%;
+    flex-grow: 1;
+    align-items: center;
+}
+
+.mobile-login-wrap {
+    margin-left: auto;
+}
+
+/* Custom Fullscreen Mobile Menu (Sleek Redesign) */
+@media (max-width: 1199.98px) {
+    .custom-mobile-menu {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        background-color: rgba(5, 7, 9, 0.98);
+        backdrop-filter: blur(25px);
+        -webkit-backdrop-filter: blur(25px);
+        z-index: 1050;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start; /* Ensure items start below logo */
+        padding-top: 6rem; /* Space for the logo */
+        padding-left: 2rem;
+        padding-right: 2rem;
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-20px);
+        transition: opacity 0.4s ease, transform 0.4s ease, visibility 0.4s ease;
+        overflow-y: auto; /* Allow scrolling if screen is too small */
+    }
+    
+    .custom-mobile-menu.show-menu {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+
+    .mobile-menu-links {
+        margin-top: 0;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .mobile-menu-links .nav-item {
+        width: 100%;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05); /* Sleek separators */
+    }
+    
+    .mobile-menu-links .nav-item:last-child {
+        border-bottom: none;
+    }
+
+    .mobile-menu-links .nav-link {
+        font-size: 1.15rem; /* Smaller, cleaner size */
+        font-weight: 500;
+        padding: 1rem 0;
+        text-align: left;
+        width: 100%;
+    }
+    
+    .mobile-login-wrap {
+        width: 100%;
+        margin-top: 2rem;
+        margin-left: 0;
+    }
+
+    .mobile-login-btn {
+        font-size: 1.1rem;
+        font-weight: 600;
+        width: 100%;
+        padding: 0.8rem;
+    }
+
+    /* Toggle Icon Logic */
+    .navbar-toggler.menu-open .menu-icon-default {
+        display: none !important;
+    }
+    .navbar-toggler.menu-open .menu-icon-close {
+        display: inline-block !important;
+    }
+}
+</style>
+
